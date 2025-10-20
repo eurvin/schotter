@@ -1,0 +1,8 @@
+[package]
+name = "schotter1"
+version = "0.1.0"
+authors = ["Eurvin"]
+edition = "2024"
+
+[dependencies]
+nannou.workspace = true
