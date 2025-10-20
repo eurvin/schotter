@@ -9,13 +9,25 @@ const HEIGHT: u32 = ROWS * SIZE + 2 * MARGIN;
 const LINE_WIDTH: f32 = 0.06;
 
 fn main() {
-    nannou::sketch(view)
-        .size(WIDTH, HEIGHT)
+    nannou::app(model)
+        .update(update)
         .loop_mode(LoopMode::loop_once())
         .run();
 }
 
-fn view(app: &App, frame: Frame) {
+struct Model {}
+
+fn model(app: &App) -> Model {
+    let _window = app
+        .new_window()
+        .title(app.exe_name().unwrap())
+        .size(WIDTH, HEIGHT)
+        .view(view)
+        .build()
+        .unwrap();
+}
+
+fn view(app: &App, _model: &Model, frame: Frame) {
     let draw = app.draw();
     let gdraw = draw
         .scale(SIZE as f32)
@@ -43,3 +55,5 @@ fn view(app: &App, frame: Frame) {
     }
     draw.to_frame(app, &frame).unwrap();
 }
+
+fn update(_app: &App, _model: &mut Model, _update: Update) {}
