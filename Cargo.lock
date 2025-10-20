@@ -1854,6 +1854,9 @@ dependencies = [
 [[package]]
 name = "schotter2"
 version = "0.1.0"
+dependencies = [
+ "nannou",
+]
 
 [[package]]
 name = "scoped-tls"
