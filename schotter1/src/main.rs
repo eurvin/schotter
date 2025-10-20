@@ -17,6 +17,7 @@ fn main() {
 
 fn view(app: &App, frame: Frame) {
     let draw = app.draw();
+    draw.background().color(SNOW);
     let gdraw = draw
         .scale(SIZE as f32)
         .scale_y(-1.0)
@@ -34,7 +35,7 @@ fn view(app: &App, frame: Frame) {
             cdraw
                 .rect()
                 .no_fill()
-                .stroke(WHITE)
+                .stroke(DARKSLATEGRAY)
                 .stroke_weight(LINE_WIDTH)
                 .w_h(1.0, 1.0)
                 .x_y(x_offset, y_offset)
