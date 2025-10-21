@@ -1,5 +1,5 @@
 [workspace]
-members = ["schotter1", "schotter2", "schotter3a"]
+members = ["schotter1", "schotter2", "schotter3a", "schotter4a"]
 
 [workspace.dependencies]
 nannou = "0.19.0"
