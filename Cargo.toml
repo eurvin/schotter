@@ -1,8 +1,9 @@
 [workspace]
-members = ["schotter1", "schotter2"]
+members = ["schotter1", "schotter2", "schotter3a"]
 
 [workspace.dependencies]
 nannou = "0.19.0"
+nannou_egui = "0.19.0"
 
 [package]
 name = "schotter"
@@ -11,3 +12,4 @@ edition = "2024"
 
 [dependencies]
 nannou.workspace = true
+nannou_egui.workspace = true
